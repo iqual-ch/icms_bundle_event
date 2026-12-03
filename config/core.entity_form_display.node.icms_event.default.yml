@@ -30,6 +30,7 @@ dependencies:
     - paragraphs
     - path
     - scheduler
+    - scheduler_content_moderation_integration
     - tagify
     - tagify_user_list
     - text
@@ -318,6 +319,12 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  publish_state:
+    type: scheduler_moderation
+    weight: 53
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   revision_log:
     type: hide_revision_field_log_widget
     weight: 15
@@ -380,6 +387,12 @@ content:
   unpublish_on:
     type: datetime_timestamp_no_default
     weight: 14
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  unpublish_state:
+    type: scheduler_moderation
+    weight: 55
     region: content
     settings: {  }
     third_party_settings: {  }
