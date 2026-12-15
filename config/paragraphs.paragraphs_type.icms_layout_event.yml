@@ -7,7 +7,7 @@ id: icms_layout_event
 label: Event
 icon_uuid: null
 icon_default: null
-description: 'The <em>Event</em> provides functionalities and data structures to capture scheduled activities, enriched with structured data as needed.'
+description: Shows upcoming events, either as teasers sorted by start date or as a calendar, optionally limited to chosen topics or the topics of the current page. Past events are hidden from the teaser list automatically. Use it for an event overview or to show related events on other pages.
 behavior_plugins:
   paragraphs_blokkli_data:
     enabled: true

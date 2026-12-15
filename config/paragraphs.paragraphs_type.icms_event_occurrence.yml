@@ -5,5 +5,5 @@ id: icms_event_occurrence
 label: 'Event occurrence'
 icon_uuid: null
 icon_default: null
-description: 'The <em>Event Occurrence</em> represents a specific instance of an event, capturing the exact date, time, location, and other details unique to that particular occurrence.'
+description: A single date of an event, with start and end time, address, and map coordinates. Add one entry per date in the event's edit form; recurring events or events at several venues get several entries.
 behavior_plugins: {  }

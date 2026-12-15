@@ -1,1 +1,2 @@
 label: Ereigniseintritt
+description: Ein einzelner Termin einer Veranstaltung mit Beginn und Ende, Adresse und Geokoordinaten. Im Bearbeitungsformular der Veranstaltung einen Eintrag pro Termin erfassen; wiederkehrende Veranstaltungen oder solche an mehreren Orten erhalten mehrere Einträge.
