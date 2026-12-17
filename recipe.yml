@@ -60,6 +60,7 @@ config:
         schema_configuration.core_composable.bundles.paragraph.icms_layout_event.enabled: true
         schema_configuration.core_composable.fields.paragraph.field_icms_topics: field_icms_topics
         schema_configuration.core_composable.fields.paragraph.field_icms_listing_type: field_icms_listing_type
+        schema_configuration.core_composable.fields.paragraph.field_icms_teaser_limit: field_icms_teaser_limit
         # icms_event_occurrence paragraph and its fields.
         schema_configuration.core_composable.bundles.paragraph.icms_event_occurrence.enabled: true
         schema_configuration.core_composable.fields.paragraph.field_icms_address: field_icms_address

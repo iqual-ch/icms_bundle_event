@@ -4,6 +4,7 @@ dependencies:
   config:
     - field.field.paragraph.icms_layout_event.field_icms_listing_type
     - field.field.paragraph.icms_layout_event.field_icms_pretitle
+    - field.field.paragraph.icms_layout_event.field_icms_teaser_limit
     - field.field.paragraph.icms_layout_event.field_icms_text
     - field.field.paragraph.icms_layout_event.field_icms_title
     - field.field.paragraph.icms_layout_event.field_icms_title_style
@@ -58,6 +59,13 @@ content:
     settings:
       size: 60
       placeholder: ''
+    third_party_settings: {  }
+  field_icms_teaser_limit:
+    type: number
+    weight: 13
+    region: content
+    settings:
+      placeholder: 'Standard (12|3)'
     third_party_settings: {  }
   field_icms_text:
     type: text_textarea
